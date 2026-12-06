@@ -1,7 +1,7 @@
 {
-  "version": "3.8.53",
-  "versionCode": 3853,
-  "minVersion": "3.8.53",
-  "releaseNotes": "Cadastro mais seguro: confirma\u00e7\u00e3o de e-mail para contas novas e reivindica\u00e7\u00e3o de loja e pesqueiro aprovada pelo Cev\u00f4.",
-  "downloadUrl": "https://raw.githubusercontent.com/jucasyska1/pescaon-apk/main/PescaON-v3.8.53.apk"
+  "version": "3.8.54",
+  "versionCode": 3854,
+  "minVersion": "3.8.54",
+  "releaseNotes": "Data de nascimento no cadastro agora em Dia, M\u00eas e Ano, f\u00e1cil de ler.",
+  "downloadUrl": "https://raw.githubusercontent.com/jucasyska1/pescaon-apk/main/PescaON-v3.8.54.apk"
 }
